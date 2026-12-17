@@ -1,0 +1,31 @@
+media: images
+content:
+  - name: portfolio
+    label: Portfolio Content
+    type: file
+    path: projects.json
+    fields:
+      - { name: name, label: Name, type: string }
+      - { name: headline, label: Headline, type: string }
+      - { name: email, label: Email, type: string }
+      - { name: github, label: GitHub URL, type: string }
+      - { name: resume, label: Resume PDF Filename, type: string }
+      - name: projects
+        label: Projects
+        type: object
+        list: true
+        fields:
+          - { name: title, label: Title, type: string }
+          - { name: category, label: Category, type: string }
+          - { name: summary, label: Short Summary, type: text }
+          - { name: details, label: Full Details, type: text }
+          - { name: tags, label: Tags, type: string, list: true }
+          - { name: image, label: Image, type: image }
+      - name: experience
+        label: Experience
+        type: object
+        list: true
+        fields:
+          - { name: role, label: Role & Organization, type: string }
+          - { name: date, label: Dates, type: string }
+          - { name: summary, label: Summary, type: text }
