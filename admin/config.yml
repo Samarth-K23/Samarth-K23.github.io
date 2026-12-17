@@ -1,1 +1,38 @@
+backend:
+  name: github
+  repo: Samarth-K23/samarthkorada.github.io
+  branch: main
 
+media_folder: "images"
+public_folder: "images"
+
+collections:
+  - name: "portfolio"
+    label: "Portfolio Content"
+    files:
+      - label: "Site & Projects"
+        name: "projects"
+        file: "projects.json"
+        fields:
+          - { label: "Name", name: "name", widget: "string" }
+          - { label: "Headline", name: "headline", widget: "string" }
+          - { label: "Email", name: "email", widget: "string" }
+          - { label: "GitHub URL", name: "github", widget: "string" }
+          - { label: "Resume PDF Filename", name: "resume", widget: "string" }
+          - label: "Projects"
+            name: "projects"
+            widget: "list"
+            fields:
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "Category", name: "category", widget: "string" }
+              - { label: "Short Summary", name: "summary", widget: "text" }
+              - { label: "Full Details (Modal)", name: "details", widget: "text" }
+              - { label: "Tags", name: "tags", widget: "list" }
+              - { label: "Image", name: "image", widget: "image", required: false }
+          - label: "Experience"
+            name: "experience"
+            widget: "list"
+            fields:
+              - { label: "Role & Organization", name: "role", widget: "string" }
+              - { label: "Dates", name: "date", widget: "string" }
+              - { label: "Summary", name: "summary", widget: "text" }
