@@ -1,0 +1,53 @@
+{
+  "name": "Samarth Korada",
+  "headline": "Junior in SMCS Magnet Program | Robotics & Mechatronics Engineer",
+  "email": "samarth@example.com",
+  "github": "https://github.com/Samarth-K23",
+  "resume": "resume.pdf",
+  "projects": [
+    {
+      "title": "5-DOF Cycloidal Robotic Arm",
+      "category": "Mechatronics & Control",
+      "summary": "Autonomous 5-DOF arm engineered for automated optics lab alignment using custom 3D-printed cycloidal gearboxes and closed-loop sensing.",
+      "details": "Designed a 5-DOF manipulator (turret yaw, shoulder pitch, elbow pitch, 2-DOF bevel-gear differential wrist, and claw) actuated by NEMA 17 stepper motors, TMC2209 drivers, REV Through Bore Encoders, and a Raspberry Pi 4.",
+      "tags": ["Onshape", "Cycloidal Drives", "NEMA 17", "Raspberry Pi 4"],
+      "image": ""
+    },
+    {
+      "title": "FTC Team 47 Beavers (Worlds 3rd-Place Design)",
+      "category": "Competitive Robotics",
+      "summary": "Captain and Design Lead for a 5-person mechanical sub-team; advanced to the FIRST World Championship and earned 3rd-place Design Award.",
+      "details": "Led CAD mastersketching and fabrication in Onshape for a 330° servo-powered turret, 2-stage 3D-printed gear system, dual-flywheel shooter, 2-shaft mecanum intake, and passive spindexer.",
+      "tags": ["Onshape", "3D Printing", "Leadership", "FTC"],
+      "image": ""
+    },
+    {
+      "title": "UV-A Faded Receipt Text Restoration",
+      "category": "Computer Vision & Imaging",
+      "summary": "Python + Qt Creator desktop app that uses UV-A imaging and spectral processing to recover faded thermal receipt text.",
+      "details": "Implemented Histogram Equalization, Laplacian Convolution, High-Pass Filtering, Fourier Transform, PCA, MNF, and Spectral Angle Mapper (SAM) pipelines for non-destructive text recovery.",
+      "tags": ["Python", "Qt Creator", "PCA / MNF", "UV-A Imaging"],
+      "image": ""
+    },
+    {
+      "title": "UV-C Self-Purifying Water Bottle",
+      "category": "Embedded Hardware & CAD",
+      "summary": "Portable 3D-printed water bottle prototype combining a physical filter cap, UV-C LED purification circuit, and aeration system.",
+      "details": "Modeled the multi-part enclosure and seals in Onshape and prototyped the embedded UV-C sterilization electronics for portable field use.",
+      "tags": ["Onshape", "UV-C LEDs", "Prototyping", "CAD"],
+      "image": ""
+    }
+  ],
+  "experience": [
+    {
+      "role": "Engineering Intern — Temple Allen Industries",
+      "date": "Jun 2026 – Nov 2026",
+      "summary": "Assembled industrial systems and designed CAD models for custom stoppers and fixtures in Rockville, MD."
+    },
+    {
+      "role": "Coalition Lead — MoCo Robo Alliance",
+      "date": "Mar 2026 – Present",
+      "summary": "Led a 14-team countywide robotics advocacy coalition; secured a $500K–$600K Montgomery County STEM budget allocation for teacher stipends."
+    }
+  ]
+}
